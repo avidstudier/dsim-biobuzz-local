@@ -20,7 +20,7 @@ jobs:
           node-version: 22
 
       - name: Unpack DSIM source
-        run: unzip -q DSIM-BIOBUZZ-PHCODE-IPAD-SOURCE.zip -d source
+        run: unzip -q DSIM-BIOBUZZ-PHCODE-IPAD-SOURCE-FIXED.zip -d source
 
       - name: Install dependencies
         run: npm ci
